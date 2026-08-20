@@ -1,0 +1,165 @@
+# Política de Privacidade — Rede-social-automacao
+
+**Última atualização:** 19 de agosto de 2026
+
+Esta Política de Privacidade descreve como o aplicativo **Rede-social-automacao**, operado pela **DSMA Soluções**, trata dados pessoais durante a conexão com o Instagram e a publicação de posts, carrosséis e Reels.
+
+## 1. Controlador dos dados
+
+**DSMA Soluções**  
+CNPJ: **534.512.81/0001-65**  
+E-mail para assuntos de privacidade: **contato@dsmasolucoes.com**
+
+## 2. Finalidade do aplicativo
+
+O Rede-social-automacao permite que usuários autorizados:
+
+- selecionem o formato da publicação;
+- escrevam uma legenda;
+- enviem imagens ou vídeos;
+- publiquem o conteúdo em uma conta profissional do Instagram.
+
+O aplicativo não vende dados pessoais nem utiliza as informações para publicidade, criação de perfis comportamentais ou decisões automatizadas.
+
+## 3. Dados tratados
+
+Dependendo da utilização, o aplicativo poderá tratar:
+
+- identificador da conta profissional do Instagram;
+- nome de usuário do Instagram;
+- token de acesso fornecido pela Meta;
+- legendas informadas pelo usuário;
+- imagens e vídeos selecionados para publicação;
+- identificadores e links das publicações realizadas;
+- endereço IP, data, horário e informações técnicas eventualmente registradas pelo servidor de hospedagem;
+- informações necessárias para autenticação e segurança do painel.
+
+O Rede-social-automacao não solicita a senha da conta do Instagram. A autenticação e a autorização de acesso são realizadas pelos mecanismos oficiais da Meta.
+
+## 4. Como os dados são utilizados
+
+Os dados são tratados exclusivamente para:
+
+- autenticar a conta profissional do Instagram;
+- confirmar que o usuário possui autorização para publicar;
+- hospedar temporariamente ou operacionalmente os arquivos em endereço acessível pela API da Meta;
+- criar e publicar posts, carrosséis e Reels;
+- acompanhar o processamento de imagens e vídeos;
+- apresentar a confirmação e o endereço da publicação;
+- prevenir acessos não autorizados, abusos e falhas;
+- cumprir obrigações legais ou regulatórias.
+
+## 5. Bases legais
+
+O tratamento poderá ser realizado com fundamento:
+
+- na execução de contrato ou de procedimentos solicitados pelo usuário;
+- no legítimo interesse de operar, proteger e melhorar o aplicativo;
+- no cumprimento de obrigação legal ou regulatória;
+- no consentimento, quando ele for aplicável e solicitado;
+- no exercício regular de direitos em processos administrativos, judiciais ou arbitrais.
+
+O tratamento observa a [Lei Geral de Proteção de Dados Pessoais — Lei nº 13.709/2018](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm).
+
+## 6. Compartilhamento de dados
+
+Para executar a publicação, os dados poderão ser compartilhados com:
+
+- **Meta Platforms e Instagram**, responsáveis pela autenticação, processamento e publicação do conteúdo;
+- **Cloudinary**, utilizado para armazenar e disponibilizar as imagens e os vídeos necessários à publicação;
+- fornecedor de hospedagem e infraestrutura do aplicativo;
+- autoridades públicas, quando houver obrigação legal ou ordem válida.
+
+Esses fornecedores podem tratar dados conforme suas próprias políticas de privacidade e termos de serviço.
+
+## 7. Transferência internacional
+
+Meta, Cloudinary e fornecedores de infraestrutura podem operar servidores localizados fora do Brasil. Por isso, os dados poderão ser transferidos internacionalmente para execução do serviço, observando-se as medidas contratuais, técnicas e legais aplicáveis.
+
+## 8. Armazenamento e retenção
+
+O Rede-social-automacao não mantém um banco de dados próprio com histórico permanente de publicações.
+
+Os dados são conservados da seguinte forma:
+
+- tokens permanecem no ambiente seguro do servidor até serem substituídos, revogados ou excluídos;
+- imagens e vídeos enviados ao Cloudinary podem permanecer armazenados até sua exclusão manual ou aplicação de uma regra de retenção;
+- legendas e mídias publicadas permanecem no Instagram conforme as configurações da conta e as políticas da Meta;
+- registros técnicos de acesso podem ser mantidos pelo provedor de hospedagem pelo período necessário para segurança, diagnóstico e cumprimento de obrigações legais.
+
+Os dados serão eliminados quando deixarem de ser necessários, ressalvadas as hipóteses de conservação permitidas pela legislação.
+
+## 9. Segurança
+
+São adotadas medidas razoáveis para proteger os dados, incluindo:
+
+- armazenamento de credenciais apenas no servidor;
+- comunicação por HTTPS quando o aplicativo estiver publicado;
+- proteção do painel por senha;
+- ausência de exposição do token do Instagram no navegador;
+- restrição do uso das credenciais às operações necessárias;
+- validação dos formatos e da quantidade de arquivos;
+- atualização e substituição de credenciais quando necessário.
+
+Apesar dessas medidas, nenhum sistema conectado à internet pode garantir segurança absoluta.
+
+## 10. Cookies e tecnologias semelhantes
+
+O Rede-social-automacao não utiliza cookies próprios para publicidade, rastreamento ou análise comportamental.
+
+O provedor de hospedagem ou os serviços externos acessados poderão utilizar registros técnicos ou tecnologias estritamente necessárias para segurança e funcionamento, conforme suas respectivas políticas.
+
+## 11. Direitos dos titulares
+
+Nos termos da LGPD, o titular poderá solicitar:
+
+- confirmação da existência de tratamento;
+- acesso aos dados;
+- correção de dados incompletos, inexatos ou desatualizados;
+- informações sobre o compartilhamento;
+- anonimização, bloqueio ou exclusão de dados desnecessários ou tratados irregularmente;
+- portabilidade, quando aplicável;
+- eliminação de dados tratados com consentimento, ressalvadas as hipóteses legais;
+- revogação do consentimento;
+- oposição a determinado tratamento;
+- revisão de decisões automatizadas, caso venham a existir.
+
+Mais informações estão disponíveis na página de [direitos dos titulares da Autoridade Nacional de Proteção de Dados](https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados-1/direito-dos-titulares).
+
+## 12. Exclusão dos dados e desconexão do Instagram
+
+Para solicitar a exclusão dos dados tratados pelo Rede-social-automacao:
+
+1. envie uma mensagem para **contato@dsmasolucoes.com**;
+2. use o assunto **“Exclusão de dados — Rede-social-automacao”**;
+3. informe o nome de usuário da conta do Instagram;
+4. forneça as informações estritamente necessárias para comprovar que você é o titular ou representante autorizado.
+
+Após a confirmação da identidade, a DSMA Soluções adotará as medidas aplicáveis para:
+
+- eliminar mídias armazenadas no Cloudinary;
+- remover tokens e credenciais associados;
+- excluir registros mantidos diretamente pelo aplicativo;
+- informar eventual necessidade de conservação por obrigação legal.
+
+Conteúdos já publicados no Instagram deverão ser excluídos diretamente na conta do Instagram ou por meio de funcionalidade disponibilizada pela Meta.
+
+O usuário também poderá revogar o acesso do aplicativo pelas configurações de segurança e permissões da sua conta Meta ou Instagram.
+
+## 13. Crianças e adolescentes
+
+O Rede-social-automacao é destinado a usuários responsáveis por contas profissionais e não foi desenvolvido para utilização por crianças. Não há coleta intencional de dados de crianças ou adolescentes.
+
+## 14. Alterações nesta política
+
+Esta Política poderá ser atualizada para refletir mudanças no aplicativo, nos fornecedores utilizados ou na legislação. A versão vigente indicará sempre a data da última atualização.
+
+Alterações relevantes serão comunicadas pelos meios disponíveis antes de entrarem em vigor, quando necessário.
+
+## 15. Contato
+
+Dúvidas, solicitações ou reclamações relacionadas à privacidade devem ser encaminhadas para:
+
+**DSMA Soluções**  
+E-mail: **contato@dsmasolucoes.com**  
+Responsável: **Daniel Silva**
